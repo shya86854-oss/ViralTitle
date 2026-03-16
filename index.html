@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ViralTitle AI - Title Description Hashtag Generator</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#111;
+color:white;
+text-align:center;
+}
+
+header{
+background:black;
+padding:20px;
+font-size:28px;
+font-weight:bold;
+}
+
+nav{
+background:#222;
+padding:15px;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+nav a:hover{
+color:#00ffcc;
+}
+
+section{
+padding:40px;
+}
+
+input{
+width:60%;
+padding:12px;
+font-size:16px;
+border:none;
+border-radius:5px;
+}
+
+button{
+padding:12px 25px;
+background:#00ffcc;
+border:none;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+margin-top:10px;
+}
+
+button:hover{
+background:#00cc99;
+}
+
+.box{
+background:#1c1c1c;
+padding:20px;
+margin-top:20px;
+border-radius:8px;
+}
+
+footer{
+background:black;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+ViralTitle AI Generator
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+<a href="#privacy">Privacy Policy</a>
+</nav>
+
+<section id="home">
+
+<h1>Title Description Hashtag Generator</h1>
+
+<input type="text" id="keyword" placeholder="Enter Your Topic">
+
+<br>
+
+<button onclick="generate()">Generate</button>
+
+<div class="box">
+
+<h2>Title</h2>
+<p id="title"></p>
+
+<h2>Description</h2>
+<p id="desc"></p>
+
+<h2>Hashtags</h2>
+<p id="tags"></p>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h1>About Us</h1>
+
+<p>
+ViralTitle AI is a free tool that helps creators generate viral titles,
+descriptions and hashtags for YouTube, Instagram and social media.
+Our goal is to help content creators grow faster.
+</p>
+
+</section>
+
+<section id="contact">
+
+<h1>Contact</h1>
+
+<p>Email: shya86854@gmail.com</p>
+
+</section>
+
+<section id="privacy">
+
+<h1>Privacy Policy</h1>
+
+<p>
+We respect your privacy. Our website does not collect personal data.
+All tools are free to use for creators.
+</p>
+
+</section>
+
+<footer>
+
+© 2026 ViralTitle AI | All Rights Reserved
+
+</footer>
+
+<script>
+
+function generate(){
+
+var keyword=document.getElementById("keyword").value;
+
+document.getElementById("title").innerText=
+"Top 10 "+keyword+" Tips That Will Blow Your Mind";
+
+document.getElementById("desc").innerText=
+"This video explains the best "+keyword+" strategies that help you grow faster. Watch till the end to learn powerful tricks.";
+
+document.getElementById("tags").innerText=
+"#"+keyword+" #viral #youtube #trending #contentcreator #growth";
+
+}
+
+</script>
+
+</body>
+</html>
